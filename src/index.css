@@ -1,0 +1,26 @@
+@import "tailwindcss";
+.shadow-green-glow {
+  box-shadow: 0 0 20px 6px rgba(16, 185, 129, 0.75); /* green glow */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+html, body, #root {
+  background: #000;   /* ensures no white strip even if something overflows */
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-x: none;
+}

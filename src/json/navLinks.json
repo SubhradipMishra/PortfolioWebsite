@@ -1,0 +1,23 @@
+[
+    {
+        "title":"Home",
+        "path" : "/" 
+    },
+   
+    {
+         "title":"Skill",
+        "path" : "/skill" 
+    },
+    {
+         "title":"Project",
+        "path" : "/project" 
+    },
+    {
+         "title": "Achivment",
+         "path" : "/achivment"
+    },
+    {
+         "title":"Contact",
+          "path" :"/contact"
+    }
+]
